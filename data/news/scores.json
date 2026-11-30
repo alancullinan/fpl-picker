@@ -686,7 +686,23 @@
    "captain": 0,
    "started": [],
    "benched": []
+  },
+  {
+   "gw": 12,
+   "chip": null,
+   "xi": -6,
+   "captain": -3,
+   "started": [
+    "Belloumi"
+   ],
+   "benched": [
+    "Haaland"
+   ],
+   "cap": [
+    "Calvert-Lewin",
+    "Tavernier"
+   ]
   }
  ],
- "overrides_net": -6
+ "overrides_net": -15
 }
