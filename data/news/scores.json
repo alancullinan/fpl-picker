@@ -702,7 +702,23 @@
     "Calvert-Lewin",
     "Tavernier"
    ]
+  },
+  {
+   "gw": 13,
+   "chip": null,
+   "xi": -4,
+   "captain": 0,
+   "started": [
+    "Raya",
+    "De Cuyper",
+    "Calvert-Lewin"
+   ],
+   "benched": [
+    "Gomez",
+    "Trafford",
+    "Silva"
+   ]
   }
  ],
- "overrides_net": -15
+ "overrides_net": -19
 }
