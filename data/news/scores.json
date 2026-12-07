@@ -718,7 +718,23 @@
     "Trafford",
     "Silva"
    ]
+  },
+  {
+   "gw": 14,
+   "chip": null,
+   "xi": -2,
+   "captain": 4,
+   "started": [
+    "Virgil"
+   ],
+   "benched": [
+    "Rogers"
+   ],
+   "cap": [
+    "Haaland",
+    "Tavernier"
+   ]
   }
  ],
- "overrides_net": -19
+ "overrides_net": -17
 }
