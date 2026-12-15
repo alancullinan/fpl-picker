@@ -734,6 +734,18 @@
     "Haaland",
     "Tavernier"
    ]
+  },
+  {
+   "gw": 15,
+   "chip": null,
+   "xi": 0,
+   "captain": 0,
+   "started": [
+    "Silva"
+   ],
+   "benched": [
+    "Tavernier"
+   ]
   }
  ],
  "overrides_net": -17
