@@ -746,7 +746,21 @@
    "benched": [
     "Tavernier"
    ]
+  },
+  {
+   "gw": 16,
+   "chip": null,
+   "xi": 7,
+   "captain": 0,
+   "started": [
+    "Raya",
+    "Calvert-Lewin"
+   ],
+   "benched": [
+    "Trafford",
+    "Calafiori"
+   ]
   }
  ],
- "overrides_net": -17
+ "overrides_net": -10
 }
