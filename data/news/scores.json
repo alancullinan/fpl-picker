@@ -760,6 +760,14 @@
     "Trafford",
     "Calafiori"
    ]
+  },
+  {
+   "gw": 17,
+   "chip": null,
+   "xi": 0,
+   "captain": 0,
+   "started": [],
+   "benched": []
   }
  ],
  "overrides_net": -10
